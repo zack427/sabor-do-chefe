@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sabor do Chef Restaurante e Marmitaria — comida caseira de alto padrão em Vila Nova Cachoeirinha, São Paulo. Marmitas, pratos executivos e o melhor do tempero brasileiro." />
+  <title>Sabor do Chef · Restaurante e Marmitaria</title>
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-line"></span>
+      <p class="loader-text">SABOR DO CHEF</p>
+      <span class="loader-line"></span>
+    </div>
+  </div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">
+        <img src="images/logo.png" alt="Sabor do Chef" />
+        <div class="logo-text">
+          <span class="logo-title">Sabor do Chef</span>
+          <span class="logo-sub">Restaurante & Marmitaria</span>
+        </div>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#cardapio" class="nav-link">Cardápio</a>
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="https://wa.me/5511000000000" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Pedir agora</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg" style="background-image:url('images/hero.jpg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <p class="eyebrow reveal">— Desde a primeira garfada —</p>
+      <h1 class="hero-title">
+        <span class="reveal-line"><span>O verdadeiro</span></span>
+        <span class="reveal-line"><span><em>sabor</em> da casa,</span></span>
+        <span class="reveal-line"><span>na sua mesa.</span></span>
+      </h1>
+      <p class="hero-sub reveal">Comida caseira de alto padrão, marmitas artesanais e pratos executivos preparados todos os dias com ingredientes frescos no coração da Vila Nova Cachoeirinha.</p>
+      <div class="hero-actions reveal">
+        <a href="#cardapio" class="btn btn-gold">Ver Cardápio</a>
+        <a href="https://wa.me/5511000000000" target="_blank" rel="noopener" class="btn btn-outline">Peça pelo WhatsApp</a>
+      </div>
+      <a href="#sobre" class="scroll-indicator" aria-label="Rolar para baixo">
+        <span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>✦ Comida Caseira ✦ Marmitas Artesanais ✦ Pratos Executivos ✦ Tempero da Casa ✦ Entrega Rápida ✦ Ingredientes Frescos</span>
+      <span>✦ Comida Caseira ✦ Marmitas Artesanais ✦ Pratos Executivos ✦ Tempero da Casa ✦ Entrega Rápida ✦ Ingredientes Frescos</span>
+    </div>
+  </div>
+
+  <!-- Sobre -->
+  <section id="sobre" class="section sobre">
+    <div class="container grid-2">
+      <div class="sobre-img reveal-up">
+        <img src="images/chef.jpg" alt="Chef finalizando prato" loading="lazy" />
+        <div class="sobre-badge">
+          <strong>+10</strong>
+          <span>anos de tradição</span>
+        </div>
+      </div>
+      <div class="sobre-text">
+        <p class="eyebrow reveal-up">— Sobre nós —</p>
+        <h2 class="title reveal-up">Tradição, afeto e <em>tempero</em> em cada prato.</h2>
+        <p class="reveal-up">No <strong>Sabor do Chef</strong> acreditamos que comer bem é um ato de cuidado. Servimos diariamente refeições preparadas com ingredientes selecionados, técnicas de cozinha clássica e o tempero único da casa — herdado de receitas de família.</p>
+        <p class="reveal-up">Mais que um restaurante, somos uma <strong>marmitaria de confiança</strong> para quem busca praticidade sem abrir mão de qualidade. Atendemos clientes que valorizam comida honesta, fresca e feita com carinho.</p>
+        <ul class="features">
+          <li class="reveal-up"><span>01</span><div><h4>Ingredientes Frescos</h4><p>Selecionados todos os dias.</p></div></li>
+          <li class="reveal-up"><span>02</span><div><h4>Receitas da Casa</h4><p>Tempero tradicional brasileiro.</p></div></li>
+          <li class="reveal-up"><span>03</span><div><h4>Entrega Rápida</h4><p>Marmitas quentinhas até você.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section id="cardapio" class="section cardapio">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">— Cardápio —</p>
+        <h2 class="title center reveal-up">Pratos que contam <em>histórias</em></h2>
+        <p class="subtitle reveal-up">Uma seleção de clássicos brasileiros executados com técnica e carinho.</p>
+      </div>
+
+      <div class="menu-tabs reveal-up">
+        <button class="tab active" data-cat="todos">Todos</button>
+        <button class="tab" data-cat="executivo">Executivo</button>
+        <button class="tab" data-cat="marmita">Marmitas</button>
+        <button class="tab" data-cat="especial">Especiais</button>
+      </div>
+
+      <div class="menu-grid">
+        <article class="dish reveal-up" data-cat="executivo">
+          <div class="dish-img"><img src="images/picanha.jpg" alt="Picanha grelhada" loading="lazy" /></div>
+          <div class="dish-info">
+            <div class="dish-head"><h3>Picanha Grelhada</h3><span class="price">R$ 49,90</span></div>
+            <p>Picanha selecionada na brasa, acompanhada de arroz, feijão tropeiro e vinagrete da casa.</p>
+          </div>
+        </article>
+
+        <article class="dish reveal-up" data-cat="especial">
+          <div class="dish-img"><img src="images/feijoada.jpg" alt="Feijoada completa" loading="lazy" /></div>
+          <div class="dish-info">
+            <div class="dish-head"><h3>Feijoada Completa</h3><span class="price">R$ 44,90</span></div>
+            <p>Tradicional feijoada com cortes nobres, couve refogada, farofa, laranja e arroz branco.</p>
+          </div>
+        </article>
+
+        <article class="dish reveal-up" data-cat="executivo">
+          <div class="dish-img"><img src="images/parmegiana.jpg" alt="Frango à Parmegiana" loading="lazy" /></div>
+          <div class="dish-info">
+            <div class="dish-head"><h3>Frango à Parmegiana</h3><span class="price">R$ 38,90</span></div>
+            <p>Filé de frango empanado, molho rústico de tomate, queijo gratinado, arroz e fritas.</p>
+          </div>
+        </article>
+
+        <article class="dish reveal-up" data-cat="executivo">
+          <div class="dish-img"><img src="images/strogonoff.jpg" alt="Strogonoff de Carne" loading="lazy" /></div>
+          <div class="dish-info">
+            <div class="dish-head"><h3>Strogonoff de Carne</h3><span class="price">R$ 36,90</span></div>
+            <p>Filé mignon ao molho cremoso da casa, arroz soltinho e batata palha crocante.</p>
+          </div>
+        </article>
+
+        <article class="dish reveal-up" data-cat="marmita">
+          <div class="dish-img"><img src="images/marmita.jpg" alt="Marmita Executiva" loading="lazy" /></div>
+          <div class="dish-info">
+            <div class="dish-head"><h3>Marmita Executiva</h3><span class="price">R$ 24,90</span></div>
+            <p>Frango grelhado, arroz, feijão, salada fresca e farofa. Quentinha e completa.</p>
+          </div>
+        </article>
+
+        <article class="dish reveal-up" data-cat="especial">
+          <div class="dish-img"><img src="images/lasanha.jpg" alt="Lasanha à Bolonhesa" loading="lazy" /></div>
+          <div class="dish-info">
+            <div class="dish-head"><h3>Lasanha à Bolonhesa</h3><span class="price">R$ 39,90</span></div>
+            <p>Massa fresca em camadas, ragu de carne, molho bechamel e mussarela gratinada.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-cta reveal-up">
+        <a href="https://wa.me/5511000000000" target="_blank" rel="noopener" class="btn btn-gold">Fazer pedido agora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria" class="section galeria">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">— Galeria —</p>
+        <h2 class="title center reveal-up">Uma <em>experiência</em> em cada detalhe</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="g-item g-tall reveal-up"><img src="images/ambiente1.jpg" alt="Ambiente do restaurante" loading="lazy" /></div>
+        <div class="g-item reveal-up"><img src="images/picanha.jpg" alt="Picanha" loading="lazy" /></div>
+        <div class="g-item reveal-up"><img src="images/feijoada.jpg" alt="Feijoada" loading="lazy" /></div>
+        <div class="g-item reveal-up"><img src="images/marmita.jpg" alt="Marmita" loading="lazy" /></div>
+        <div class="g-item g-wide reveal-up"><img src="images/chef.jpg" alt="Chef em ação" loading="lazy" /></div>
+        <div class="g-item reveal-up"><img src="images/lasanha.jpg" alt="Lasanha" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="container cta-inner">
+      <h2 class="reveal-up">Pronto para experimentar o verdadeiro <em>sabor da casa</em>?</h2>
+      <a href="https://wa.me/5511000000000" target="_blank" rel="noopener" class="btn btn-gold reveal-up">Peça pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="section contato">
+    <div class="container grid-2">
+      <div class="contato-info">
+        <p class="eyebrow reveal-up">— Contato —</p>
+        <h2 class="title reveal-up">Venha nos <em>visitar</em></h2>
+        <p class="reveal-up">Estamos prontos para receber você com a melhor comida caseira da região.</p>
+
+        <div class="info-block reveal-up">
+          <h4>📍 Endereço</h4>
+          <p>R. Franklin do Amaral, 62<br />Vila Nova Cachoeirinha<br />São Paulo - SP, 02479-000</p>
+          <a href="https://maps.app.goo.gl/hTAnvKWYePt7oCuTA" target="_blank" rel="noopener" class="link-gold">Abrir no Google Maps →</a>
+        </div>
+
+        <div class="info-block reveal-up">
+          <h4>🕐 Horário de Funcionamento</h4>
+          <p>Segunda a Sábado · 11h às 15h<br />Domingo · Fechado</p>
+        </div>
+
+        <div class="info-block reveal-up">
+          <h4>📱 Contato</h4>
+          <p>WhatsApp: (11) 0000-0000</p>
+          <a href="https://wa.me/5511000000000" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Chamar no WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="contato-map reveal-up">
+        <iframe
+          src="https://www.google.com/maps?q=R.+Franklin+do+Amaral,+62+-+Vila+Nova+Cachoeirinha,+São+Paulo+-+SP&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização Sabor do Chef"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Sabor do Chef" />
+        <p>Sabor do Chef · Restaurante & Marmitaria<br />Comida caseira feita com carinho desde sempre.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navegação</h5>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-col">
+        <h5>Redes Sociais</h5>
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">Facebook</a>
+        <a href="#" target="_blank" rel="noopener">TikTok</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <a href="https://maps.app.goo.gl/hTAnvKWYePt7oCuTA" target="_blank" rel="noopener">R. Franklin do Amaral, 62</a>
+        <a href="https://wa.me/5511000000000" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© <span id="year"></span> Sabor do Chef. Todos os direitos reservados.</p>
+      <p>Feito com ♥ em São Paulo</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating -->
+  <a href="https://wa.me/5511000000000" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 .4C7.4.4.4 7.4.4 16c0 2.8.7 5.5 2.1 7.9L.3 31.7l8-2.1c2.3 1.3 4.9 1.9 7.6 1.9h.1c8.6 0 15.6-7 15.6-15.6S24.6.4 16 .4zm0 28.5h-.1c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.7 1.2 1.3-4.6-.3-.5C3.7 20.8 3 18.5 3 16 3 8.8 8.8 3 16 3s13 5.8 13 13-5.8 12.9-13 12.9zm7.2-9.7c-.4-.2-2.3-1.1-2.7-1.3-.4-.1-.6-.2-.9.2s-1 1.3-1.3 1.6c-.2.2-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1.1-2-2.4-2.2-2.8-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3.1-.5 0-.7-.1-.2-.9-2.2-1.2-3-.3-.8-.7-.7-.9-.7h-.8c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.4s1.5 4 1.7 4.3c.2.3 2.9 4.4 7 6.2.9.4 1.7.6 2.3.8 1 .3 1.8.3 2.5.2.8-.1 2.3-1 2.6-1.9.3-.9.3-1.7.2-1.9-.1-.2-.4-.3-.8-.5z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
